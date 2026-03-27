@@ -1,0 +1,8 @@
+export default function Contacto() {
+    return(
+        <section id="contacto" className="py-22">
+            <h2>Contacto</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tenetur quod, dolore commodi temporibus in hic eius saepe odio repudiandae nam laboriosam! Sunt dolore omnis iure quas eveniet atque aspernatur, nulla tempora praesentium odio sit recusandae nisi veniam architecto officiis ducimus reiciendis eum vel sint, suscipit itaque voluptatem? Iste, eveniet ad? Officiis facilis unde qui, fugiat accusamus ut ad! Ducimus voluptate, ab quas laboriosam itaque eveniet magnam eligendi odio aut repellendus iste, dicta aliquid, sit impedit? Maxime consectetur atque aliquam ipsum neque saepe ab in mollitia asperiores, fugit nisi a ut sunt aliquid architecto sint deleniti excepturi aut accusamus. Itaque id libero eos. Non nobis veritatis aut assumenda laudantium repellat iste fugiat soluta odio voluptates excepturi consequuntur, enim inventore ullam neque! Perspiciatis quas veritatis, nostrum repellat tempora praesentium magnam maxime aperiam excepturi necessitatibus! Beatae dolorum facere eius accusamus minus expedita autem nulla facilis, quis odio odit tenetur sequi. Eaque nostrum, totam velit, aut cum vel qui, omnis a obcaecati aliquam reiciendis. Perspiciatis rem soluta vel, omnis qui modi necessitatibus autem fugit placeat praesentium itaque veritatis magni error quibusdam eveniet nisi aliquam repellendus ex nobis sequi iste. Voluptatem molestiae sed, nisi non aperiam quisquam tempora nesciunt, suscipit possimus necessitatibus eveniet odio esse.</p>
+        </section>
+    )
+}

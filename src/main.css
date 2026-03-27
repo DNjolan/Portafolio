@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+    --color-floral-white: #fffcf2;
+    --color-silver: #ccc5b9;
+    --color-charcoal-brown: #403d39;
+    --color-carbon-black: #252422;
+    --color-spicy-paprika: #eb5e28;
+}
+
+body {
+    background-color: var(--color-carbon-black);
+    color: var(--color-floral-white)
+}
