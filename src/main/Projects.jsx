@@ -34,7 +34,7 @@ export default function Projects() {
                     <img
                         src="https://res.cloudinary.com/dugj0ugxo/image/upload/q_auto:good,f_auto/v1774644577/visiontechnology_wgpjqk.png"
                         alt="Hero Cumbres Box"
-                        className="rounded-tr-3xl object-cover w-full h-full"
+                        className="rounded-tr-3xl object-[0px_0px] object-cover w-full h-full"
                     />
                     <a href="https://visiontechnology.cl/" target="_blank" className={`absolute top-0 bottom-0 left-0 right-0 rounded-tr-3xl bg-charcoal-brown/40 backdrop-blur-md flex flex-col gap-6 justify-between items-center py-12 transition-all duration-400 ease-in-out cursor-pointer ` + (projectTwo ? "opacity-100" : "opacity-0")}>
                         <p className="px-2 text-pretty">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Praesentium id, maiores a labore aliquam quia delectus voluptatem consequatur tempore? Itaque vitae perferendis temporibus. Neque voluptate, corrupti voluptates enim impedit quia exercitationem. Velit, delectus? Id perspiciatis voluptas maxime, asperiores error quasi!</p>
